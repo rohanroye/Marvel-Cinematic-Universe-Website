@@ -1,0 +1,6 @@
+{
+  "name": "Marvel Cinematic Universe - Interactive Timeline",
+  "description": "An extraordinary, immersive, and interactive digital documentary and timeline of the Marvel Cinematic Universe, featuring cosmic visuals and scroll-driven cinematic storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
